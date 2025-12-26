@@ -1,0 +1,70 @@
+==========================================
+  GitHub 인증 - 간단 가이드
+==========================================
+
+❌ GitHub 앱 등록 필요 없음!
+✅ Personal Access Token만 생성하면 됩니다
+
+
+📋 5분 안에 끝내기:
+
+
+1단계: GitHub 웹사이트 접속
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+https://github.com/settings/tokens
+
+
+2단계: 토큰 생성
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. "Generate new token" 클릭
+2. "Generate new token (classic)" 선택
+3. Note: "Image Resizer" 입력
+4. Expiration: 원하는 기간 선택
+5. Select scopes: ✅ repo 체크
+6. "Generate token" 클릭
+
+
+3단계: 토큰 복사
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+⚠️ 중요: 토큰은 한 번만 보여집니다!
+복사해서 안전한 곳에 저장하세요
+
+예: ghp_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+
+
+4단계: 사용하기
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+터미널에서:
+
+  git push -u origin main
+
+- Username: GitHub 사용자명
+- Password: 비밀번호가 아니라 토큰 입력!
+
+
+💡 한 번 저장하기 (선택사항)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+토큰을 한 번 저장하면 다음부터 자동 사용:
+
+  git config --global credential.helper osxkeychain
+
+
+❓ 왜 토큰을 사용하나요?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+- GitHub는 보안을 위해 비밀번호로 Git 작업을 막았습니다
+- Personal Access Token을 사용해야 합니다
+- 더 안전하고 관리하기 쉽습니다
+
+
+🔗 빠른 링크
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+토큰 생성: https://github.com/settings/tokens
+자세한 가이드: GitHub-인증-가이드.md
+
